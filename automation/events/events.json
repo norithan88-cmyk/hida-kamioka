@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T02:44:43.993Z",
+  "updated_at": "2026-12-01T09:57:40.019Z",
   "source_name": "飛騨市公式サイト イベントRSS（「神岡」を含むもののみ）",
   "source_urls": [
     "https://www.city.hida.gifu.jp/rss/10/list5.xml"
@@ -17,24 +17,24 @@
       "published_at": "2026-05-01T12:00:00+09:00"
     },
     {
-      "title": "神岡城でパネル展「知られざる神岡の縄文」",
-      "url": "https://www.city.hida.gifu.jp/site/bunka/81991.html",
-      "summary": "神岡城でパネル展「知られざる神岡の縄文」",
-      "start_date": "2026-04-01",
-      "end_date": "2026-11-30",
+      "title": "神岡図書館でフランス刺繍の魅力を紹介 Merry Christmas！作品展",
+      "url": "https://www.city.hida.gifu.jp/soshiki/47/89515.html",
+      "summary": "神岡在住でフランス刺繍歴45年の本田美智子さんと、刺繍教室の生徒たちによる作品展を開催します。クリスマスをテーマにしたオリジナル作品など約20点を展示するほか、同時開催として「てづくり翻訳えほん」も併せて展示します。",
+      "start_date": "2026-12-05",
+      "end_date": "2026-12-06",
       "category": "飛騨市公式",
       "source": "飛騨市公式サイト",
-      "published_at": "2026-03-31T12:00:00+09:00"
+      "published_at": "2026-12-01T00:00:00+09:00"
     },
     {
-      "title": "飛騨神岡の城めぐりオータムキャンペーン2026",
-      "url": "https://www.city.hida.gifu.jp/soshiki/32/88536.html",
-      "summary": "飛騨神岡の城めぐりオータムキャンペーン2026",
-      "start_date": "2026-11-01",
-      "end_date": "2026-11-30",
+      "title": "【市民掲示板】神岡中学校 探Q発表会",
+      "url": "https://www.city.hida.gifu.jp/site/koho/89622.html",
+      "summary": "【市民掲示板】神岡中学校 探Q発表会",
+      "start_date": "2026-12-22",
+      "end_date": "2026-12-22",
       "category": "飛騨市公式",
       "source": "飛騨市公式サイト",
-      "published_at": "2026-10-29T00:00:00+09:00"
+      "published_at": "2026-12-01T00:00:00+09:00"
     }
   ]
 }
