@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-09T05:53:07.274Z",
+  "updated_at": "2026-12-10T09:44:41.434Z",
   "source_name": "飛騨市公式サイト イベントRSS（「神岡」を含むもののみ）",
   "source_urls": [
     "https://www.city.hida.gifu.jp/rss/10/list5.xml"
   ],
-  "event_count": 3,
+  "event_count": 4,
   "events": [
     {
       "title": "全天候型の子どもの遊び場（ハートぴあ広場・神岡親子ふれあい広場）",
@@ -25,6 +25,16 @@
       "category": "飛騨市公式",
       "source": "飛騨市公式サイト",
       "published_at": "2026-12-08T00:00:00+09:00"
+    },
+    {
+      "title": "「ひだ電子図書館」おためしデー（神岡図書館）",
+      "url": "https://www.city.hida.gifu.jp/soshiki/31/89668.html",
+      "summary": "ひだ電子図書館の使い方や利用のコツを伝授します",
+      "start_date": "2026-12-17",
+      "end_date": "2026-12-17",
+      "category": "飛騨市公式",
+      "source": "飛騨市公式サイト",
+      "published_at": "2026-12-10T09:00:00+09:00"
     },
     {
       "title": "【市民掲示板】神岡中学校 探Q発表会",
