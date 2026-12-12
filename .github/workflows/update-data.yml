@@ -24,13 +24,19 @@ jobs:
         with:
           node-version: '22'
 
-      # 1つが失敗してもラジオは止めない（失敗した分は前回のデータを維持）
-      - name: 神岡関連のイベント・ニュース・募集を収集
+      # 収集は1つずつ別ステップで実行する。
+      # 1つが失敗しても他の収集は止めない（失敗した分は前回のデータを維持）
+      - name: 神岡関連のイベントを収集
         continue-on-error: true
-        run: |
-          node automation/events/collect-events.mjs
-          node automation/news/collect-news.mjs
-          node automation/jobs/collect-jobs.mjs
+        run: node automation/events/collect-events.mjs
+
+      - name: 神岡関連のニュースを収集
+        continue-on-error: true
+        run: node automation/news/collect-news.mjs
+
+      - name: 神岡関連の募集を収集
+        continue-on-error: true
+        run: node automation/jobs/collect-jobs.mjs
 
       - name: 変更があるときだけ保存
         shell: bash

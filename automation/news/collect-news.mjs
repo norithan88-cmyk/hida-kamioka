@@ -1,4 +1,4 @@
-import { mkdir, writeFile } from 'node:fs/promises';
+import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -65,6 +65,15 @@ async function fetchSource(source) {
   return parseRss(await response.text(), source);
 }
 
+async function readPreviousNews() {
+  try {
+    const data = JSON.parse(await readFile(OUTPUT_PATH, 'utf8'));
+    return Array.isArray(data.news) ? data.news : [];
+  } catch {
+    return [];
+  }
+}
+
 async function main() {
   const collected = await fetchSource(SOURCE);
   const seen = new Set();
@@ -79,7 +88,14 @@ async function main() {
     })
     .slice(0, 40);
 
-  if (news.length === 0) throw new Error('神岡関連の新着情報を1件も取得できなかったため、既存データを保持します。');
+  // RSSは取得できたが「神岡」関連の新着が0件の日は、前回のニュースを残したまま
+  // 確認日時（updated_at）だけを更新する。サイトの更新バーが止まらないようにするため。
+  if (news.length === 0) {
+    const previous = await readPreviousNews();
+    if (previous.length === 0) throw new Error('神岡関連の新着情報を1件も取得できず、既存データもないため保存しません。');
+    news.push(...previous);
+    console.log('神岡関連の新着はありませんでした。前回のニュースを維持し、確認日時だけ更新します。');
+  }
 
   const payload = {
     updated_at: new Date().toISOString(),
