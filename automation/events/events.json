@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-22T02:42:53.350Z",
+  "updated_at": "2026-12-23T01:27:30.370Z",
   "source_name": "飛騨市公式サイト イベントRSS（「神岡」を含むもののみ）",
   "source_urls": [
     "https://www.city.hida.gifu.jp/rss/10/list5.xml"
   ],
-  "event_count": 2,
+  "event_count": 1,
   "events": [
     {
       "title": "全天候型の子どもの遊び場（ハートぴあ広場・神岡親子ふれあい広場）",
@@ -15,16 +15,6 @@
       "category": "飛騨市公式",
       "source": "飛騨市公式サイト",
       "published_at": "2026-05-01T12:00:00+09:00"
-    },
-    {
-      "title": "【市民掲示板】神岡中学校 探Q発表会",
-      "url": "https://www.city.hida.gifu.jp/site/koho/89622.html",
-      "summary": "【市民掲示板】神岡中学校 探Q発表会",
-      "start_date": "2026-12-22",
-      "end_date": "2026-12-22",
-      "category": "飛騨市公式",
-      "source": "飛騨市公式サイト",
-      "published_at": "2026-12-01T00:00:00+09:00"
     }
   ]
 }
